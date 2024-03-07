@@ -2,7 +2,9 @@
 
 ## Description
 
-Welcome to the Justin DeMatteis Website Wiki! This wiki provides comprehensive information about Justin DeMatteis' personal website, hosted on GitHub Pages. Explore and learn more about Justin's online presence and the features offered by the website.
+Welcome to the Justin DeMatteis Website Wiki! This wiki provides comprehensive information about Justin DeMatteis' personal website, hosted on GitHub Pages. Explore and learn more about Justin's online presence and the features offered by the website.  
+
+**COMING SOON Justinnovate.ca**
 
 ## Table of Contents
 
@@ -18,7 +20,12 @@ To view Justin DeMatteis' website, simply visit [justindema76.github.io](https:/
 
 ## Usage
 
-Discover the various sections and features of Justin DeMatteis' website by navigating through the pages. Learn more about Justin's background, projects, and interests directly on the website.
+Discover the various sections and features of my website by navigating through the pages. Learn more about my background, projects, and interests directly on the website.  
+
+> **Innovation is Always a Work In Progress!!**
+>                          
+>Justin DeMatteis
+
 
 ## Contributing
 
