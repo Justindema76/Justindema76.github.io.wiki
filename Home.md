@@ -29,7 +29,7 @@ Discover the various sections and features of my website by navigating through t
 
 ## Contributing
 
-While contributions to the content of Justin DeMatteis' website may not be applicable, your feedback and suggestions are always welcome. If you have thoughts or recommendations, feel free to reach out to Justin directly.
+Contributions to the content of Justin DeMatteis' website may not be applicable to all; however, your feedback and suggestions are greatly encouraged. If you have thoughts or recommendations, please don't hesitate to reach out to Justin directly. Additionally, I am open to collaborating with any and all developers who are interested in contributing to the website.
 
 ## Credits
 
