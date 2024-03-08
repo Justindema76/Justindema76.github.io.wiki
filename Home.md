@@ -1,4 +1,4 @@
-# Justin DeMatteis Website Wiki
+# Justin DeMatteis Website Wiki - JustinNOVATE
 
 ## Description
 
@@ -24,7 +24,7 @@ Discover the various sections and features of my website by navigating through t
 
 > **Innovation is Always a Work In Progress!!**
 >                          
->Justin DeMatteis
+>>Justin DeMatteis
 
 
 ## Contributing
@@ -35,10 +35,13 @@ While contributions to the content of Justin DeMatteis' website may not be appli
 
 Justin DeMatteis' Website wouldn't be possible without the creative input and support from:
 
-- John Doe (@johndoe)
-- Jane Smith (@janesmith)
+- [Ghat GPT](https://chat.openai.com/)
+- [GOOGLE](https://google.com/)
+- [YouTube](https://youtube.com)
 
-Special thanks to the supporters who have made this website possible.
+An Honourable mention to Michael Lewis [Dakuma](https://github.com/dakuma) 
+
+Special thanks to the my supporters who have made this website possible.
 
 ## License
 
